@@ -1,0 +1,88 @@
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Data & Cache
+data/sop_documents/*.pdf
+data/chroma_store/*
+data/embedding_cache/*
+!data/sop_documents/.gitkeep
+!data/chroma_store/.gitkeep
+!data/embedding_cache/.gitkeep
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+.hypothesis/
+
+# Streamlit
+.streamlit/
+.streamlit_cache/
+.streamlit_cache_v2/
+streamlit_version.txt
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+*~
+.~*
+
+# Node (if using any JS)
+node_modules/
+npm-debug.log
+
+# IDE Specific
+*.sublime-project
+*.sublime-workspace

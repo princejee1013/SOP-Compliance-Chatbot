@@ -1,0 +1,2 @@
+# This directory stores the FAISS vector index
+# It will be auto-generated when you process documents
